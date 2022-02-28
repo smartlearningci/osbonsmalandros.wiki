@@ -36,7 +36,7 @@ Anos antes... Flávio não perde uma oportunidade para mostrar a sua intelectual
 [Fonte - RTP Play](https://www.rtp.pt/programa/tv/p39809/e4)
 
 ## Arnaldo - O Figurante
-![Arnaldo - O Figurante](![image](https://user-images.githubusercontent.com/44145370/156020080-1e31b090-499e-4ee3-9c33-539342c81c3c.png))
+![Arnaldo - O Figurante](![image](https://user-images.githubusercontent.com/44145370/156020080-1e31b090-499e-4ee3-9c33-539342c81c3c.png)
 
 No dia do assalto, tudo se precipita. Pedro tem de vestir um fato de apicultor e Silvino fica preso na casa de banho. Arnaldo, ao ver que a polícia se aproxima, sai com as mãos no ar...
 Anos antes... Arnaldo envolve-se numa luta por causa de Maria Odette, a namorada de um amigo, e aí começa uma carreira de pugilista. Torna-se um sucesso regional e, meses depois, reencontra Maria Odette que apresenta agora um sotaque francês esquisito e é realizadora de cinema. Ela convida-o para ser figurante, ele aceita de caras!
