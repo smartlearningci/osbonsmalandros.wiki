@@ -44,7 +44,7 @@ Anos antes... Arnaldo envolve-se numa luta por causa de Maria Odette, a namorada
 [Fonte - RTP Play](https://www.rtp.pt/programa/tv/p39809/e2)
 
 ## Adelaide - A Magrinha
-![Adelaide - A Magrinha](![image](https://thumbs.web.sapo.io/?W=770&H=0&delay_optim=1&webp=1&epic=YTVhuYwQneKYrKjHIJp6703udixqn7UR7WDr8gbMIic25XwFMsGaEvLWzqVD6yhouQZqPLTQ3OAgUmPvl7ehig2OQlEBEQ5owzOGNQp+V1cFKys=)
+![Adelaide - A magrinha](https://thumbs.web.sapo.io/?W=770&H=0&delay_optim=1&webp=1&epic=YTVhuYwQneKYrKjHIJp6703udixqn7UR7WDr8gbMIic25XwFMsGaEvLWzqVD6yhouQZqPLTQ3OAgUmPvl7ehig2OQlEBEQ5owzOGNQp+V1cFKys=)
 
 Antes do assalto, os Malandros almoçam num restaurante finório quando dão pela falta de Adelaide: fugiu da cadeira de rodas e não quer participar no assalto!
 Anos antes... Adelaide trabalha nas ruas de Lisboa. Conhece Carlos num baile, homem com má reputação e por quem se apaixona. Adelaide acompanha-o nos seus crimes, enquanto se dedica à leitura do seu mapa astral. Depois de Carlos ir preso, Adelaide vai até ao Bar da Japonesa à espera de um tal Renato...
