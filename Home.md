@@ -15,7 +15,7 @@ Falámos com o bando e daí surgiram as seguintes necessidades
 * Testem bem. Caso contrário não pagamos.
 * É isso....
 
-##Como vão fazer - Após aconselhamento técnico especializado dos nossos consultores
+## Como vão fazer - Após aconselhamento técnico especializado dos nossos consultores
 * Liguagem de programação: JAVA
 * Framework: Spring + Thymeleaf
 * Testes: JUnit + Spring
